@@ -42,3 +42,5 @@ def adjust_brightness(image: np.ndarray, delta: int) -> np.ndarray:
 def bgr_to_rgb(image: np.ndarray) -> np.ndarray:
     """Swap OpenCV's BGR channel order to the RGB order other tools expect."""
     return image[:, :, ::-1]
+
+

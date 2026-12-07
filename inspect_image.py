@@ -6,7 +6,7 @@ import logging
 import sys
 from pathlib import Path
 
-import cv2
+import cv2 
 import numpy as np
 
 logger = logging.getLogger(__name__)
@@ -54,4 +54,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())|
+    sys.exit(main())

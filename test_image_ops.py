@@ -33,3 +33,7 @@ def test_brightness_clips_instead_of_wrapping() -> None:
 def test_bgr_to_rgb_swaps_first_and_last_channel(image: np.ndarray) -> None:
     rgb = bgr_to_rgb(image)
     assert np.array_equal(rgb[..., 0], image[..., 2])
+
+def test_flip_twice_returns_original(image: np.ndarray) -> None:
+    flipped_twice = flip_horizontal(flip_horizontal(image))
+    assert np.array_equal(flipped_twice, image)
